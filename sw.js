@@ -1,5 +1,5 @@
 // Bump this when you change any file, so phones pick up the new version.
-const CACHE = 'sleep-calc-v1';
+const CACHE = 'sleep-calc-v2';
 const FILES = [
   './',
   './index.html',

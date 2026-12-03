@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sleep Cycle Calculator</title>
 <meta name="description" content="Find the best times to go to bed or wake up, based on 90-minute sleep cycles.">
-<meta name="theme-color" content="#0c1a1f">
+<meta name="theme-color" content="#000000">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -18,12 +18,13 @@
 VOICE: calm, quiet, bedside.
 IDEA: a bedside clock face / night sky — times read like a clock radio.
 PICTURE: the result list itself, huge hanging times, each with a strip of 90-min cycle blocks.
-COLOUR and TYPE: deep night teal ground, moonlight ink, warm coral accent for the best pick; Georgia numerals + system sans (no web fonts, so it works offline).
+COLOUR and TYPE: pure OLED black ground, moonlight ink, warm coral accent for the best pick; Georgia numerals + system sans (no web fonts, so it works offline).
 LAYOUT: one calm column, mode switch on top, input, then results.
 */
-:root{color-scheme:dark;--bg:#0c1a1f;--panel:#13262c;--line:#21414a;--ink:#e9f0ef;--mute:#9db3b3;--acc:#ff8a65;--cyc:#2d5c66;--cyc2:#3f7c88}
+:root{color-scheme:dark;--bg:#000;--panel:#0b1012;--line:#1e2b2f;--ink:#e9f0ef;--mute:#9db3b3;--acc:#ff8a65;--cyc:#2d5c66;--cyc2:#3f7c88}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:radial-gradient(120% 60% at 80% -10%,#173840 0%,var(--bg) 60%) fixed,var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;overflow-x:clip;min-height:100vh}
+[hidden]{display:none!important}
+body{margin:0;background:#000;color:var(--ink);font:16px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;overflow-x:clip;min-height:100vh}
 .wrap{max-width:640px;margin:0 auto;padding:calc(clamp(24px,5vw,56px) + env(safe-area-inset-top)) max(5vw,16px,env(safe-area-inset-right)) calc(48px + env(safe-area-inset-bottom)) max(5vw,16px,env(safe-area-inset-left))}
 h1{font:700 clamp(32px,7vw,46px)/1.05 Georgia,'Times New Roman',serif;margin:0 0 6px;text-wrap:balance}
 .sub{color:var(--mute);margin:0 0 24px}
